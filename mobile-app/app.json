@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "fiesto",
+    "slug": "fiesto",
+    "version": "1.0.3",
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "experiments": {
+      "typedRoutes": true
+    },
+    "assetBundlePatterns": [
+      "assets/images/*",
+      "assets/fonts/*"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "607665c5-5326-48b4-9b21-9e5b3389f977"
+      }
+    },
+    "owner": "kartikey08",
+    "android": {
+      "package": "com.kartikey08.fiesto"
+    }
+  }
+}
