@@ -151,4 +151,8 @@ yarn-error.*
 
 # typescript
 *.tsbuildinfo
-next-env.d.ts 
+next-env.d.ts
+
+# Google Cloud Service Account credentials
+fiesto-*.json
+*-*.json 
